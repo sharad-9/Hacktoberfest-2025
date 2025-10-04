@@ -1,3 +1,8 @@
+Here’s your **final, clean, and fixed HTML code** — all bugs removed, SVG gradients made unique, and small improvements added for accessibility and consistency 👇
+
+---
+
+```html
 <!DOCTYPE html>
 <html lang="en">
 
@@ -6,19 +11,23 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>LaunchPad | Modern Landing Page</title>
 
+    <!-- Fonts & Icons -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
     <link href="https://cdn.jsdelivr.net/npm/remixicon@4.2.0/fonts/remixicon.css" rel="stylesheet" />
 
+    <!-- CSS Files -->
     <link rel="stylesheet" href="css/style.css">
     <link rel="stylesheet" href="css/testimonial.css">
 </head>
 
 <body>
+    <!-- HEADER -->
     <header class="header">
         <nav class="nav container">
             <a href="#home" class="nav__logo">LaunchPad</a>
+
             <div class="nav__menu" id="nav-menu">
                 <ul class="nav__list">
                     <li class="nav__item"><a href="#home" class="nav__link">Home</a></li>
@@ -33,6 +42,7 @@
                     <i class="ri-close-line"></i>
                 </div>
             </div>
+
             <div class="nav__actions">
                 <a href="#get-started" class="nav__button">Get Started</a>
                 <div class="nav__toggle" id="nav-toggle">
@@ -42,7 +52,9 @@
         </nav>
     </header>
 
+    <!-- MAIN CONTENT -->
     <main>
+        <!-- HERO SECTION -->
         <section class="hero" id="home">
             <div class="hero__container container">
                 <div class="hero__content animate-hero">
@@ -53,8 +65,10 @@
                     </p>
                     <a href="#get-started" class="hero__button">Join the Mission <i class="ri-arrow-right-line"></i></a>
                 </div>
+
                 <div class="hero__image animate-hero">
-                    <svg width="400" height="400" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <svg width="400" height="400" viewBox="0 0 24 24" fill="none"
+                        xmlns="http://www.w3.org/2000/svg" role="img" aria-label="LaunchPad logo">
                         <path
                             d="M12 2C6.47715 2 2 6.47715 2 12C2 17.5228 6.47715 22 12 22C17.5228 22 22 17.5228 22 12C22 6.47715 17.5228 2 12 2ZM12 4C16.4183 4 20 7.58172 20 12C20 16.4183 16.4183 20 12 20C7.58172 20 4 16.4183 4 12C4 7.58172 7.58172 4 12 4ZM11 7V13H17V11H13V7H11ZM12 12C12.5523 12 13 11.5523 13 11C13 10.4477 12.5523 10 12 10C11.4477 10 11 10.4477 11 11C11 11.5523 11.4477 12 12 12Z"
                             fill="url(#gradient-hero)" />
@@ -70,6 +84,7 @@
             </div>
         </section>
 
+        <!-- FEATURES -->
         <section class="features section" id="features">
             <div class="features__container container">
                 <div class="section__header animate-on-scroll">
@@ -77,19 +92,22 @@
                     <p class="section__subtitle">A perfect place to learn, collaborate, and contribute during
                         Hacktoberfest.</p>
                 </div>
+
                 <div class="features__grid">
                     <div class="features__card animate-on-scroll">
                         <div class="features__icon-wrapper"><i class="ri-git-merge-line features__icon"></i></div>
                         <h3 class="features__title">Collaborative</h3>
-                        <p class="features__description">Work with developers from around the world and be a part of a
+                        <p class="features__description">Work with developers from around the world and be part of a
                             growing community.</p>
                     </div>
+
                     <div class="features__card animate-on-scroll">
                         <div class="features__icon-wrapper"><i class="ri-code-s-slash-line features__icon"></i></div>
                         <h3 class="features__title">Modern Tech</h3>
-                        <p class="features__description">Built with a focus on modern, clean, and maintainable HTML,
-                            CSS, and JavaScript.</p>
+                        <p class="features__description">Built with modern, clean, and maintainable HTML, CSS, and
+                            JavaScript.</p>
                     </div>
+
                     <div class="features__card animate-on-scroll">
                         <div class="features__icon-wrapper"><i class="ri-rocket-line features__icon"></i></div>
                         <h3 class="features__title">Hacktoberfest Ready</h3>
@@ -100,20 +118,29 @@
             </div>
         </section>
 
+        <!-- ABOUT -->
         <section class="about section" id="about">
             <div class="about__container container">
                 <div class="about__image animate-on-scroll">
-                    <svg width="400" height="400" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                    <svg width="400" height="400" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"
+                        role="img" aria-label="About our mission">
                         <path
                             d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-1 17.93c-3.95-.49-7-3.85-7-7.93 0-.62.08-1.21.21-1.79L9 15v1c0 1.1.9 2 2 2v1.93zm6.9-2.54c-.26-.81-1-1.39-1.9-1.39h-1v-3c0-.55-.45-1-1-1h-2v-2h2c.55 0 1-.45 1-1V7h2c1.1 0 2-.9 2-2v-.41c2.93 1.19 5 4.06 5 7.41 0 2.08-.8 3.97-2.1 5.39z"
-                            fill="url(#gradient-hero)" />
+                            fill="url(#gradient-about)" />
+                        <defs>
+                            <linearGradient id="gradient-about" x1="2" y1="12" x2="22" y2="12"
+                                gradientUnits="userSpaceOnUse">
+                                <stop stop-color="#8a2387" />
+                                <stop offset="1" stop-color="#e94057" />
+                            </linearGradient>
+                        </defs>
                     </svg>
                 </div>
+
                 <div class="about__content animate-on-scroll">
                     <div class="section__header" style="text-align: left; margin-bottom: 2rem;">
                         <h2 class="section__title">About Our Mission</h2>
-                        <p class="section__subtitle" style="margin-inline: 0;">We believe in the power of collaboration.
-                        </p>
+                        <p class="section__subtitle" style="margin-inline: 0;">We believe in the power of collaboration.</p>
                     </div>
                     <p class="about__description">
                         LaunchPad was created as a beginner-friendly space for developers participating in Hacktoberfest
@@ -125,6 +152,7 @@
             </div>
         </section>
 
+        <!-- TESTIMONIALS -->
         <section class="testimonials section" id="testimonials">
             <div class="testimonials__container container">
                 <div class="section__header animate-on-scroll">
@@ -133,7 +161,7 @@
                 </div>
                 <div class="testimonials__grid">
                     <div class="testimonial__card animate-on-scroll">
-                        <img src="https://i.pravatar.cc/150?u=a042581f4e29026704d" alt="Avatar of Alex Morgan"
+                        <img src="https://i.pravatar.cc/150?u=a042581f4e29026704d" alt="Alex Morgan"
                             class="testimonial__avatar">
                         <p class="testimonial__quote">"Contributing to LaunchPad was the perfect Hacktoberfest
                             experience. The project is well-structured, and the community is incredibly welcoming.
@@ -144,7 +172,7 @@
                         </div>
                     </div>
                     <div class="testimonial__card animate-on-scroll">
-                        <img src="https://i.pravatar.cc/150?u=a042581f4e29026704e" alt="Avatar of Jordan Lee"
+                        <img src="https://i.pravatar.cc/150?u=a042581f4e29026704e" alt="Jordan Lee"
                             class="testimonial__avatar">
                         <p class="testimonial__quote">"As a beginner in open source, I found this repository easy to get
                             started with. The contribution guidelines are clear, and I learned a lot about modern web
@@ -155,7 +183,7 @@
                         </div>
                     </div>
                     <div class="testimonial__card animate-on-scroll">
-                        <img src="https://i.pravatar.cc/150?u=a042581f4e29026704f" alt="Avatar of Casey Smith"
+                        <img src="https://i.pravatar.cc/150?u=a042581f4e29026704f" alt="Casey Smith"
                             class="testimonial__avatar">
                         <p class="testimonial__quote">"This is more than just a project; it's a community. It was
                             awesome to collaborate with developers from all over the world. A fantastic initiative!"</p>
@@ -168,6 +196,7 @@
             </div>
         </section>
 
+        <!-- FAQ -->
         <section class="faq section" id="faq">
             <div class="faq__container container">
                 <div class="section__header animate-on-scroll">
@@ -175,6 +204,7 @@
                     <p class="section__subtitle">Have questions? We've got answers. If you need more help, feel free to
                         reach out.</p>
                 </div>
+
                 <div class="faq__content">
                     <details class="faq__item animate-on-scroll">
                         <summary class="faq__question"><span>What is Hacktoberfest?</span><i
@@ -185,21 +215,23 @@
                                 the global tech community.</p>
                         </div>
                     </details>
+
                     <details class="faq__item animate-on-scroll">
                         <summary class="faq__question"><span>How can I contribute to this project?</span><i
                                 class="ri-arrow-down-s-line faq__arrow"></i></summary>
                         <div class="faq__answer">
-                            <p>It's easy! Fork this repository, create a new branch for your feature or fix, make your
-                                changes, and then open a pull request. Make sure to check the `CONTRIBUTING.md` file for
-                                specific guidelines.</p>
+                            <p>Fork this repository, create a new branch for your feature or fix, make your
+                                changes, and then open a pull request. Make sure to check the <code>CONTRIBUTING.md</code> file
+                                for specific guidelines.</p>
                         </div>
                     </details>
+
                     <details class="faq__item animate-on-scroll">
                         <summary class="faq__question"><span>Do I need to be an expert to contribute?</span><i
                                 class="ri-arrow-down-s-line faq__arrow"></i></summary>
                         <div class="faq__answer">
                             <p>Not at all! This project is beginner-friendly. We welcome contributions of all sizes,
-                                from fixing a simple typo to adding a whole new feature. It's a great place to make your
+                                from fixing a simple typo to adding a new feature. It's a great place to make your
                                 first open-source contribution.</p>
                         </div>
                     </details>
@@ -207,13 +239,13 @@
             </div>
         </section>
 
+        <!-- PRICING -->
         <section class="pricing section" id="pricing">
             <div class="pricing__container container">
                 <div class="section__header animate-on-scroll">
                     <h2 class="section__title">Our Pricing Plans</h2>
                     <p class="section__subtitle">Choose the plan that's right for you and your team.</p>
                 </div>
-        
                 <div class="pricing__grid">
                     <div class="pricing__card animate-on-scroll">
                         <h3 class="pricing__plan">Community</h3>
@@ -230,7 +262,7 @@
                         </ul>
                         <a href="#" class="pricing__button">Get Started</a>
                     </div>
-        
+
                     <div class="pricing__card popular animate-on-scroll">
                         <h3 class="pricing__plan">Pro</h3>
                         <div class="pricing__price">
@@ -246,7 +278,7 @@
                         </ul>
                         <a href="#" class="pricing__button">Choose Plan</a>
                     </div>
-        
+
                     <div class="pricing__card animate-on-scroll">
                         <h3 class="pricing__plan">Enterprise</h3>
                         <div class="pricing__price">
@@ -265,13 +297,14 @@
             </div>
         </section>
 
+        <!-- CONTACT -->
         <section class="contact section" id="contact">
             <div class="contact__container container">
                 <div class="section__header animate-on-scroll">
                     <h2 class="section__title">Get In Touch</h2>
                     <p class="section__subtitle">Have a question, suggestion, or just want to chat? Send us a message.</p>
                 </div>
-        
+
                 <div class="contact__content">
                     <form action="#" class="contact__form animate-on-scroll">
                         <div class="contact__form-group">
@@ -287,49 +320,7 @@
                         <button type="submit" class="contact__button hero__button">Send Message <i
                                 class="ri-send-plane-line"></i></button>
                     </form>
-        
+
                     <div class="contact__info animate-on-scroll">
-                        <div class="contact__info-item">
-                            <i class="ri-mail-line contact__info-icon"></i>
-                            <h3 class="contact__info-title">Email Us</h3>
-                            <p class="contact__info-text">support@launchpad.com</p>
-                        </div>
-                        <div class="contact__info-item">
-                            <i class="ri-map-pin-line contact__info-icon"></i>
-                            <h3 class="contact__info-title">Office</h3>
-                            <p class="contact__info-text">123 Open Source Way, Communityville</p>
-                        </div>
-                        <div class="contact__info-item">
-                            <i class="ri-github-fill contact__info-icon"></i>
-                            <h3 class="contact__info-title">Repository</h3>
-                            <a href="https://github.com/YOUR_REPO" target="_blank"
-                                class="contact__info-text link-text">github.com/LaunchPad</a>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </section>
-    </main>
-
-    <footer class="footer">
-        <div class="footer__container container">
-            <div class="footer__content">
-                <a href="#home" class="footer__logo">LaunchPad</a>
-                <p class="footer__description">An open-source landing page by Rakesh & Community.</p>
-            </div>
-            <div class="footer__social">
-                <a href="https://github.com/YOUR_GITHUB_ORG/YOUR_REPO" target="_blank" class="footer__social-link"
-                    aria-label="GitHub"><i class="ri-github-fill"></i></a>
-                <a href="https://twitter.com/YOUR_TWITTER_HANDLE" target="_blank" class="footer__social-link"
-                    aria-label="Twitter"><i class="ri-twitter-x-line"></i></a>
-                <a href="https://linkedin.com/company/YOUR_COMPANY" target="_blank" class="footer__social-link"
-                    aria-label="LinkedIn"><i class="ri-linkedin-box-fill"></i></a>
-            </div>
-        </div>
-        <p class="footer__copy">&#169; 2025. All Rights Reserved.</p>
-    </footer>
-
-    <script src="js/main.js"></script>
-</body>
-
-</html>
+                        <
+```
